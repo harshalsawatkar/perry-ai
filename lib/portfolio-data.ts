@@ -57,25 +57,141 @@ export const stats = [
   { value: 'Global Async', label: '— US · UK · EU · UAE Friendly' },
 ] as const
 
+export type BrandLogoColorMode = 'mono' | 'color' | 'light-only' | 'dark-only'
+
 export type BrandLogo = {
   name: string
   displayName: string
   src?: string
+  colorMode?: BrandLogoColorMode
   isSpec?: boolean
 }
 
 export const BRAND_LOGOS: BrandLogo[] = [
-  { name: 'Mahindra', displayName: 'Mahindra' },
-  { name: 'Hyundai', displayName: 'Hyundai' },
-  { name: 'Filmfare', displayName: 'Filmfare' },
-  { name: 'Royal Enfield', displayName: 'Royal Enfield' },
-  { name: 'Castrol', displayName: 'Castrol' },
-  { name: 'Piaggio', displayName: 'Piaggio' },
-  { name: 'ACCURUB', displayName: 'ACCURUB' },
-  { name: 'Autologue Design', displayName: 'Autologue' },
+  { name: 'Mahindra', displayName: 'Mahindra', src: '/logos/mahindra.svg', colorMode: 'mono' },
+  { name: 'Hyundai', displayName: 'Hyundai', src: '/logos/hyundai.svg', colorMode: 'mono' },
+  { name: 'Filmfare', displayName: 'Filmfare', src: '/logos/filmfare.svg', colorMode: 'mono' },
+  { name: 'Royal Enfield', displayName: 'Royal Enfield', src: '/logos/royal-enfield.svg', colorMode: 'color' },
+  { name: 'Castrol', displayName: 'Castrol', src: '/logos/castrol.svg', colorMode: 'color' },
+  { name: 'Piaggio', displayName: 'Piaggio', src: '/logos/piaggio.svg', colorMode: 'color' },
+  { name: 'VIPS', displayName: 'VIPS', src: '/logos/vips.png', colorMode: 'dark-only' },
+  { name: 'ACCURUB', displayName: 'ACCURUB', src: '/logos/accurub.svg', colorMode: 'light-only' },
+  { name: 'Autologue Design', displayName: 'Autologue', src: '/logos/autologue.png', colorMode: 'light-only' },
   { name: 'TCU Studios', displayName: 'TCU Studios' },
-  { name: 'Tata Motors', displayName: 'Tata Motors', isSpec: true },
-  { name: 'Saffola', displayName: 'Saffola', isSpec: true },
+  { name: 'Tata Motors', displayName: 'Tata Motors', src: '/logos/tata-motors.svg', colorMode: 'mono', isSpec: true },
+  { name: 'Saffola', displayName: 'Saffola', src: '/logos/saffola.webp', colorMode: 'color', isSpec: true },
+]
+
+export type PortfolioTestimonial = {
+  id: string
+  brand: string
+  brandDisplay?: string
+  logoSrc?: string
+  logoColorMode?: BrandLogoColorMode
+  isSpec?: boolean
+  projectTitle: string
+  format: string
+  quote: string
+  role: string
+  companyContext: string
+  metricLabel?: string
+  isSample?: boolean
+}
+
+const brandLogoByName = new Map(BRAND_LOGOS.map((logo) => [logo.name, logo]))
+
+function withBrandLogo(brandName: string): { logoSrc?: string; logoColorMode?: BrandLogoColorMode } {
+  const logo = brandLogoByName.get(brandName)
+  if (!logo?.src) return {}
+  return { logoSrc: logo.src, logoColorMode: logo.colorMode ?? 'mono' }
+}
+
+// Editable draft slots referencing real portfolio campaigns and verified local logos.
+export const portfolioTestimonials: PortfolioTestimonial[] = [
+  {
+    id: 'piaggio-electrik-fx',
+    brand: 'Piaggio',
+    brandDisplay: 'Piaggio',
+    ...withBrandLogo('Piaggio'),
+    projectTitle: 'PIAGGIO 2026 Electrik FX Range',
+    format: '16:9 FILM',
+    quote:
+      'Replace with an approved quote covering launch-film pacing, EV product framing, and AI-native turnaround from brief to graded master.',
+    role: 'Brand Marketing Team',
+    companyContext: 'Draft slot · EV Launch Film',
+    metricLabel: 'Widescreen Launch Cut',
+    isSample: true,
+  },
+  {
+    id: 'hyundai-filmfare',
+    brand: 'Hyundai × Filmfare',
+    brandDisplay: 'Hyundai',
+    ...withBrandLogo('Hyundai'),
+    projectTitle: 'Hyundai × Filmfare Branded Series',
+    format: 'SERIES',
+    quote:
+      'Replace with an approved quote on episodic consistency, celebrity-campaign editorial polish, and broadcast-ready delivery across cuts.',
+    role: 'Campaign Producer',
+    companyContext: 'Draft slot · Branded Series',
+    metricLabel: 'Multi-Episode Delivery',
+    isSample: true,
+  },
+  {
+    id: 'mahindra-xuv7xo',
+    brand: 'Mahindra',
+    brandDisplay: 'Mahindra',
+    ...withBrandLogo('Mahindra'),
+    projectTitle: 'Mahindra Thar & XUV7XO Campaigns',
+    format: '9:16 + 16:9',
+    quote:
+      'Replace with an approved quote highlighting hook retention, vertical-first adaptation, and fast iteration across campaign formats.',
+    role: 'Creative Lead',
+    companyContext: 'Draft slot · Automotive Campaign',
+    metricLabel: 'Cinema + Social Suite',
+    isSample: true,
+  },
+  {
+    id: 'royal-enfield',
+    brand: 'Royal Enfield',
+    brandDisplay: 'Royal Enfield',
+    ...withBrandLogo('Royal Enfield'),
+    projectTitle: 'Guerrilla 450 AL & Reel GT v3',
+    format: '9:16 REEL',
+    quote:
+      'Replace with an approved quote capturing motorsport rhythm, sound-driven cuts, and high-energy vertical grading built for feeds.',
+    role: 'Motion & Social Team',
+    companyContext: 'Draft slot · Motorsport Reels',
+    metricLabel: 'Vertical Rhythm Edit',
+    isSample: true,
+  },
+  {
+    id: 'castrol-moto-ai',
+    brand: 'Castrol',
+    brandDisplay: 'Castrol',
+    ...withBrandLogo('Castrol'),
+    projectTitle: 'Castrol Moto AI 2',
+    format: '9:16 REEL',
+    quote:
+      'Replace with an approved quote describing AI visual craft, clean motion continuity, and campaign-ready polish without studio delays.',
+    role: 'Digital Brand Team',
+    companyContext: 'Draft slot · Motorsport AI Ad',
+    metricLabel: 'AI-Native Vertical Ad',
+    isSample: true,
+  },
+  {
+    id: 'vips-finstock-wallet',
+    brand: 'VIPS',
+    brandDisplay: 'VIPS',
+    ...withBrandLogo('VIPS'),
+    projectTitle: 'VIPS Wallet & Finstock Ad Suite',
+    format: '16:9 FILM',
+    quote:
+      'Replace with an approved quote on scripting clarity, humour timing across a seven-spot campaign slate, and cohesive DaVinci colour grading.',
+    role: 'Fintech Brand Team',
+    companyContext: 'Draft slot · 7-Spot Commercial Suite',
+    metricLabel: 'Campaign Slate Delivery',
+    isSample: true,
+  },
 ]
 
 export const placeholderVideoUrl = 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4' // legacy placeholder kept for CMS rows without a real source

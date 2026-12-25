@@ -4,6 +4,7 @@ import { StatementManifesto } from '@/components/statement-manifesto'
 import { CursorProvider } from '@/components/spatial-cursor'
 import { MediaAudioProvider } from '@/components/media-audio'
 import { HorizontalFilmsSection, VerticalReelsDeck } from '@/components/portfolio-showcases'
+import { TestimonialsSection } from '@/components/testimonials-section'
 import { StageManagerProvider } from '@/components/stage-manager-player'
 import { PortfolioBottom } from '@/components/portfolio-bottom'
 import { SmoothScroll } from '@/components/smooth-scroll'
@@ -11,6 +12,7 @@ import {
   buildBtsProjects,
   heroBackgroundProject,
   islandReelProject,
+  portfolioTestimonials,
   type PipelineStep,
   type PortfolioProject,
   type RatePlan,
@@ -34,6 +36,7 @@ export default function Portfolio({ projects, pipeline, rates, studioStack }: { 
               </CinemaHero>
               <HorizontalFilmsSection projects={catalog} />
               <VerticalReelsDeck projects={catalog} />
+              <TestimonialsSection items={portfolioTestimonials} />
               <PortfolioBottom pipeline={pipeline} rates={rates} studioStack={studioStack} serviceProjects={btsProjects} />
             </main>
           </StageManagerProvider>

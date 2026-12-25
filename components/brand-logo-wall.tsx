@@ -1,24 +1,31 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { BRAND_LOGOS, type BrandLogo } from '@/lib/portfolio-data'
+import { BRAND_LOGOS, type BrandLogo, type BrandLogoColorMode } from '@/lib/portfolio-data'
 
 type Tone = 'on-dark' | 'on-light'
 
-const imageToneClasses: Record<Tone, string> = {
-  'on-dark': 'brightness-0 invert opacity-70 hover:brightness-100 hover:invert-0 hover:opacity-100',
-  'on-light': 'grayscale opacity-70 hover:grayscale-0 hover:opacity-100',
+const colorModeClasses: Record<BrandLogoColorMode, string> = {
+  mono: 'is-mono',
+  color: 'is-color',
+  'light-only': 'is-light-only',
+  'dark-only': 'is-dark-only',
 }
 
 const fallbackToneClasses: Record<Tone, string> = {
-  'on-dark': 'text-paper/70 hover:text-gold',
-  'on-light': 'text-ink/65 hover:text-ink',
+  'on-dark': 'text-paper/75 hover:text-gold',
+  'on-light': 'text-ink/70 hover:text-ink',
 }
 
-function LogoMark({ logo, tone }: { logo: BrandLogo; tone: Tone }) {
+export function LogoMark({ logo, tone }: { logo: BrandLogo; tone: Tone }) {
   const [failed, setFailed] = useState(!logo.src)
   const imgRef = useRef<HTMLImageElement>(null)
   const label = `${logo.displayName.toUpperCase()}${logo.isSpec ? '*' : ''}`
+  const mode = logo.colorMode ?? 'mono'
+
+  useEffect(() => {
+    setFailed(!logo.src)
+  }, [logo.src])
 
   // A missing /logos/* file can fail before hydration attaches onError, so
   // also catch already-broken images once the client mounts.
@@ -41,12 +48,12 @@ function LogoMark({ logo, tone }: { logo: BrandLogo; tone: Tone }) {
           ref={imgRef}
           src={logo.src}
           alt={logo.isSpec ? `${logo.name} — spec commercial` : logo.name}
-          width={140}
+          width={156}
           height={36}
           loading="lazy"
           decoding="async"
           draggable={false}
-          className={`h-7 md:h-9 w-auto max-w-[140px] object-contain transition-all duration-300 ${imageToneClasses[tone]}`}
+          className={`h-7 md:h-9 w-auto max-w-[156px] object-contain ${colorModeClasses[mode]} is-${tone}`}
           onError={() => setFailed(true)}
         />
       )}
