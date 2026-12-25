@@ -279,53 +279,54 @@ function CinemaStackCard({
         onPointerEnter={() => { onHover(); setCursorLabel('[ WATCH FULL FILM ]') }}
         onPointerLeave={() => { onLeave(); setCursorLabel(null) }}
       >
-        <motion.div className="cinema-media" style={{ scale: videoScale }}>
-          <AutoplayVideo
-            project={project}
-            playing={playing}
-            unmuted={unmuted}
-            className="cinema-video"
-            preload={playing ? 'auto' : isNext ? 'metadata' : 'none'}
-            allowPrefetch={isNext}
-            cover
+        <div className="cinema-stage">
+          <motion.div className="cinema-media" style={{ scale: videoScale }}>
+            <AutoplayVideo
+              project={project}
+              playing={playing}
+              unmuted={unmuted}
+              className="cinema-video"
+              preload={playing ? 'auto' : isNext ? 'metadata' : 'none'}
+              allowPrefetch={isNext}
+              cover
+            />
+          </motion.div>
+          <div className="cinema-scrim" aria-hidden="true" />
+
+          <motion.button
+            type="button"
+            layoutId={`film-stage-${key}`}
+            className="cinema-open"
+            onClick={onOpen}
+            onFocus={() => { onHover(); setCursorLabel('[ WATCH FULL FILM ]') }}
+            onBlur={() => { onLeave(); setCursorLabel(null) }}
+            aria-label={`Watch full film: ${project.title}, ${project.subtitle}`}
           />
-        </motion.div>
-        <div className="cinema-scrim" aria-hidden="true" />
 
-        <motion.button
-          type="button"
-          layoutId={`film-stage-${key}`}
-          className="cinema-open"
-          onClick={onOpen}
-          onFocus={() => { onHover(); setCursorLabel('[ WATCH FULL FILM ]') }}
-          onBlur={() => { onLeave(); setCursorLabel(null) }}
-          aria-label={`Watch full film: ${project.title}, ${project.subtitle}`}
-        />
-
-        <div className="cinema-hud">
           <div className="cinema-hud-top">
             <span className="glass-pill font-mono">
               {String(order).padStart(2, '0')} / {String(total).padStart(2, '0')} · [{project.tag.toUpperCase()}]
             </span>
             <MuteToggle id={audioId} className="cinema-mute" />
           </div>
-          <div className="cinema-hud-bottom">
-            <div className="cinema-copy">
-              <h3 className="cinema-title">{project.title}</h3>
-              <p className="cinema-desc">{project.subtitle} · {project.collection === 'branded-series-cinema' ? 'Cinematic' : 'Commercial'}</p>
-            </div>
-            <Magnetic maxOffset={14} className="cinema-cta-wrap">
-              <button
-                type="button"
-                className="cinema-cta font-mono"
-                onClick={onOpen}
-                onFocus={onHover}
-                onBlur={onLeave}
-              >
-                Watch Full Film <Maximize2 size={13} aria-hidden="true" />
-              </button>
-            </Magnetic>
+        </div>
+
+        <div className="cinema-hud-bottom">
+          <div className="cinema-copy">
+            <h3 className="cinema-title">{project.title}</h3>
+            <p className="cinema-desc">{project.subtitle} · {project.collection === 'branded-series-cinema' ? 'Cinematic' : 'Commercial'}</p>
           </div>
+          <Magnetic maxOffset={14} className="cinema-cta-wrap">
+            <button
+              type="button"
+              className="cinema-cta font-mono"
+              onClick={onOpen}
+              onFocus={onHover}
+              onBlur={onLeave}
+            >
+              Watch Full Film <Maximize2 size={13} aria-hidden="true" />
+            </button>
+          </Magnetic>
         </div>
       </motion.article>
     </div>
