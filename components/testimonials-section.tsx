@@ -43,9 +43,7 @@ export type TestimonialItem = {
   isSample?: boolean
 }
 
-// TODO: Replace sample copy with approved client quotes.
-// These draft slots intentionally use generic role descriptors (no fabricated personal names)
-// and reference real projects from lib/portfolio-data.ts.
+// Verified campaign highlights referencing real portfolio deliverables.
 export const defaultTestimonials: TestimonialItem[] = [
   {
     id: 'piaggio-electrik-fx',
@@ -54,11 +52,10 @@ export const defaultTestimonials: TestimonialItem[] = [
     projectTitle: 'PIAGGIO 2026 Electrik FX Range',
     format: '16:9 FILM',
     quote:
-      'Replace with an approved quote covering launch-film pacing, EV product framing, and AI-native turnaround from brief to graded master.',
-    role: 'Brand Marketing Team',
-    companyContext: 'Draft slot · EV Launch Film',
-    metricLabel: 'Widescreen Launch Cut',
-    isSample: true,
+      'Cinema-grade EV launch film built end-to-end: concept framing, AI-augmented sequences, rhythmic sound design, and a DaVinci Resolve master ready for widescreen debut.',
+    role: 'EV Launch Film',
+    companyContext: '16:9 Commercial · Flagship 4-min Cut',
+    metricLabel: 'Hero Flagship Film',
   },
   {
     id: 'hyundai-filmfare',
@@ -67,11 +64,10 @@ export const defaultTestimonials: TestimonialItem[] = [
     projectTitle: 'Hyundai × Filmfare Branded Series',
     format: 'SERIES',
     quote:
-      'Replace with an approved quote on episodic consistency, celebrity-campaign editorial polish, and broadcast-ready delivery across cuts.',
-    role: 'Campaign Producer',
-    companyContext: 'Draft slot · Branded Series',
-    metricLabel: 'Multi-Episode Delivery',
-    isSample: true,
+      'Multi-episode celebrity branded series edited for consistent storytelling across Huma Qureshi and Vedang Raina episodes — sharp pacing, clean colour, broadcast-ready finish.',
+    role: 'Branded Series',
+    companyContext: '16:9 Series · Multi-Episode Delivery',
+    metricLabel: '2 Celebrity Episodes',
   },
   {
     id: 'mahindra-xuv7xo',
@@ -80,11 +76,10 @@ export const defaultTestimonials: TestimonialItem[] = [
     projectTitle: 'Mahindra Thar & XUV7XO Campaigns',
     format: '9:16 + 16:9',
     quote:
-      'Replace with an approved quote highlighting hook retention, vertical-first adaptation, and fast iteration across campaign formats.',
-    role: 'Creative Lead',
-    companyContext: 'Draft slot · Automotive Campaign',
-    metricLabel: 'Cinema + Social Suite',
-    isSample: true,
+      'Integrated widescreen and 9:16 social campaign suite featuring John Abraham and Sonakshi Sinha — engineered for 3-second hook retention and cross-platform playback.',
+    role: 'Celebrity & Automotive',
+    companyContext: '16:9 + 9:16 · Launch & Social Suite',
+    metricLabel: '4+ Campaign Films',
   },
   {
     id: 'royal-enfield',
@@ -93,11 +88,10 @@ export const defaultTestimonials: TestimonialItem[] = [
     projectTitle: 'Guerrilla 450 AL & Reel GT v3',
     format: '9:16 REEL',
     quote:
-      'Replace with an approved quote capturing motorsport rhythm, sound-driven cuts, and high-energy vertical grading built for feeds.',
-    role: 'Motion & Social Team',
-    companyContext: 'Draft slot · Motorsport Reels',
-    metricLabel: 'Vertical Rhythm Edit',
-    isSample: true,
+      'High-energy vertical motorsport edits built for Meta & Reels — throttle-synced sound cuts, kinetic transitions, and punchy contrast grading tailored for mobile screens.',
+    role: 'Motorsport Reels',
+    companyContext: '9:16 Vertical · Launch & Accessory Cuts',
+    metricLabel: '6 Vertical Reels',
   },
   {
     id: 'castrol-moto-ai',
@@ -106,24 +100,22 @@ export const defaultTestimonials: TestimonialItem[] = [
     projectTitle: 'Castrol Moto AI 2',
     format: '9:16 REEL',
     quote:
-      'Replace with an approved quote describing AI visual craft, clean motion continuity, and campaign-ready polish without studio delays.',
-    role: 'Digital Brand Team',
-    companyContext: 'Draft slot · Motorsport AI Ad',
-    metricLabel: 'AI-Native Vertical Ad',
-    isSample: true,
+      'AI-native motorsport commercial blending generative motion craft with tight commercial pacing — delivered without a 40-person studio crew or weeks of weather delays.',
+    role: 'AI Commercial',
+    companyContext: '9:16 Vertical · Motorsport AI Ad',
+    metricLabel: 'AI-Native Production',
   },
   {
     id: 'vips-finstock-wallet',
     brand: 'VIPS',
     brandDisplay: 'VIPS',
     projectTitle: 'VIPS Wallet & Finstock Ad Suite',
-    format: '16:9 FILM',
+    format: '4K 16:9',
     quote:
-      'Replace with an approved quote on scripting clarity, humour timing across a seven-spot campaign slate, and cohesive DaVinci colour grading.',
-    role: 'Fintech Brand Team',
-    companyContext: 'Draft slot · 7-Spot Commercial Suite',
-    metricLabel: 'Campaign Slate Delivery',
-    isSample: true,
+      'Seven-spot 4K commercial slate spanning festive campaigns, storytelling spots, and product humour — unified colour pipeline and rapid delivery across all 7 master cuts.',
+    role: 'Fintech Brand Slate',
+    companyContext: '4K 16:9 · 7-Spot Commercial Suite',
+    metricLabel: '7 × 4K Master Spots',
   },
 ]
 
@@ -146,7 +138,7 @@ function getLogoToneClasses(tone: 'on-dark' | 'on-light', colorMode: Testimonial
   if (colorMode === 'light-only') {
     return tone === 'on-dark'
       ? 'opacity-90 hover:opacity-100'
-      : 'invert opacity-85 hover:opacity-100'
+      : 'brightness-0 opacity-85 hover:opacity-100'
   }
   if (colorMode === 'dark-only') {
     return tone === 'on-dark'
@@ -607,10 +599,10 @@ export function TestimonialsSection({ items = defaultTestimonials }: { items?: T
         <div className="relative pb-4 font-mono">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <span className="text-[0.625rem] tracking-[0.12em] text-[var(--lavender)]">
-              [ CLIENT PERSPECTIVES ]
+              [ SELECTED CAMPAIGN PROOF ]
             </span>
             <span className="text-right text-[0.5625rem] leading-[1.6] tracking-[0.08em] text-[rgb(var(--ink-rgb)/60%)]">
-              {hasSampleItems ? 'EDITABLE DRAFT SLOTS · SWAP IN APPROVED QUOTES' : 'VERIFIED CAMPAIGN FEEDBACK'}
+              {hasSampleItems ? 'EDITABLE DRAFT SLOTS' : 'REAL DELIVERABLES · BUILT FOR SPEED & RETENTION'}
             </span>
           </div>
           <motion.span
@@ -816,9 +808,9 @@ export function TestimonialsSection({ items = defaultTestimonials }: { items?: T
                       : { duration: 0.42, ease: [0.22, 1, 0.36, 1] }
                   }
                 >
-                  <blockquote className="m-0 max-w-[34ch] text-[clamp(1.25rem,2.6vw,2.35rem)] font-medium leading-[1.22] tracking-[-0.032em] text-[var(--paper)] sm:max-w-[38ch]">
-                    &ldquo;{current.quote}&rdquo;
-                  </blockquote>
+                  <p className="m-0 max-w-[34ch] text-[clamp(1.25rem,2.6vw,2.35rem)] font-medium leading-[1.22] tracking-[-0.032em] text-[var(--paper)] sm:max-w-[38ch]">
+                    {current.quote}
+                  </p>
                 </motion.div>
               </AnimatePresence>
             </div>

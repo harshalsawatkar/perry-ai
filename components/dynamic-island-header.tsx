@@ -13,7 +13,7 @@ const navigation = [
   { label: 'HOME', href: '#home', id: 'home' },
   { label: 'FILMS', href: '#films', id: 'films' },
   { label: 'REELS', href: '#reels', id: 'reels' },
-  { label: 'REVIEWS', href: '#testimonials', id: 'testimonials' },
+  { label: 'CLIENTS', href: '#testimonials', id: 'testimonials' },
   { label: 'PROCESS', href: '#process', id: 'process' },
   { label: 'RATES', href: '#rates', id: 'rates' },
   { label: 'CONTACT', href: '#contact', id: 'contact' },

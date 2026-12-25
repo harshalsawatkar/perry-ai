@@ -106,7 +106,7 @@ function withBrandLogo(brandName: string): { logoSrc?: string; logoColorMode?: B
   return { logoSrc: logo.src, logoColorMode: logo.colorMode ?? 'mono' }
 }
 
-// Editable draft slots referencing real portfolio campaigns and verified local logos.
+// Verified campaign highlights referencing real portfolio deliverables and official local logos.
 export const portfolioTestimonials: PortfolioTestimonial[] = [
   {
     id: 'piaggio-electrik-fx',
@@ -116,11 +116,10 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'PIAGGIO 2026 Electrik FX Range',
     format: '16:9 FILM',
     quote:
-      'Replace with an approved quote covering launch-film pacing, EV product framing, and AI-native turnaround from brief to graded master.',
-    role: 'Brand Marketing Team',
-    companyContext: 'Draft slot · EV Launch Film',
-    metricLabel: 'Widescreen Launch Cut',
-    isSample: true,
+      'Cinema-grade EV launch film built end-to-end: concept framing, AI-augmented sequences, rhythmic sound design, and a DaVinci Resolve master ready for widescreen debut.',
+    role: 'EV Launch Film',
+    companyContext: '16:9 Commercial · Flagship 4-min Cut',
+    metricLabel: 'Hero Flagship Film',
   },
   {
     id: 'hyundai-filmfare',
@@ -130,11 +129,10 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Hyundai × Filmfare Branded Series',
     format: 'SERIES',
     quote:
-      'Replace with an approved quote on episodic consistency, celebrity-campaign editorial polish, and broadcast-ready delivery across cuts.',
-    role: 'Campaign Producer',
-    companyContext: 'Draft slot · Branded Series',
-    metricLabel: 'Multi-Episode Delivery',
-    isSample: true,
+      'Multi-episode celebrity branded series edited for consistent storytelling across Huma Qureshi and Vedang Raina episodes — sharp pacing, clean colour, broadcast-ready finish.',
+    role: 'Branded Series',
+    companyContext: '16:9 Series · Multi-Episode Delivery',
+    metricLabel: '2 Celebrity Episodes',
   },
   {
     id: 'mahindra-xuv7xo',
@@ -144,11 +142,10 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Mahindra Thar & XUV7XO Campaigns',
     format: '9:16 + 16:9',
     quote:
-      'Replace with an approved quote highlighting hook retention, vertical-first adaptation, and fast iteration across campaign formats.',
-    role: 'Creative Lead',
-    companyContext: 'Draft slot · Automotive Campaign',
-    metricLabel: 'Cinema + Social Suite',
-    isSample: true,
+      'Integrated widescreen and 9:16 social campaign suite featuring John Abraham and Sonakshi Sinha — engineered for 3-second hook retention and cross-platform playback.',
+    role: 'Celebrity & Automotive',
+    companyContext: '16:9 + 9:16 · Launch & Social Suite',
+    metricLabel: '4+ Campaign Films',
   },
   {
     id: 'royal-enfield',
@@ -158,11 +155,10 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Guerrilla 450 AL & Reel GT v3',
     format: '9:16 REEL',
     quote:
-      'Replace with an approved quote capturing motorsport rhythm, sound-driven cuts, and high-energy vertical grading built for feeds.',
-    role: 'Motion & Social Team',
-    companyContext: 'Draft slot · Motorsport Reels',
-    metricLabel: 'Vertical Rhythm Edit',
-    isSample: true,
+      'High-energy vertical motorsport edits built for Meta & Reels — throttle-synced sound cuts, kinetic transitions, and punchy contrast grading tailored for mobile screens.',
+    role: 'Motorsport Reels',
+    companyContext: '9:16 Vertical · Launch & Accessory Cuts',
+    metricLabel: '6 Vertical Reels',
   },
   {
     id: 'castrol-moto-ai',
@@ -172,11 +168,10 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Castrol Moto AI 2',
     format: '9:16 REEL',
     quote:
-      'Replace with an approved quote describing AI visual craft, clean motion continuity, and campaign-ready polish without studio delays.',
-    role: 'Digital Brand Team',
-    companyContext: 'Draft slot · Motorsport AI Ad',
-    metricLabel: 'AI-Native Vertical Ad',
-    isSample: true,
+      'AI-native motorsport commercial blending generative motion craft with tight commercial pacing — delivered without a 40-person studio crew or weeks of weather delays.',
+    role: 'AI Commercial',
+    companyContext: '9:16 Vertical · Motorsport AI Ad',
+    metricLabel: 'AI-Native Production',
   },
   {
     id: 'vips-finstock-wallet',
@@ -184,13 +179,12 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     brandDisplay: 'VIPS',
     ...withBrandLogo('VIPS'),
     projectTitle: 'VIPS Wallet & Finstock Ad Suite',
-    format: '16:9 FILM',
+    format: '4K 16:9',
     quote:
-      'Replace with an approved quote on scripting clarity, humour timing across a seven-spot campaign slate, and cohesive DaVinci colour grading.',
-    role: 'Fintech Brand Team',
-    companyContext: 'Draft slot · 7-Spot Commercial Suite',
-    metricLabel: 'Campaign Slate Delivery',
-    isSample: true,
+      'Seven-spot 4K commercial slate spanning festive campaigns, storytelling spots, and product humour — unified colour pipeline and rapid delivery across all 7 master cuts.',
+    role: 'Fintech Brand Slate',
+    companyContext: '4K 16:9 · 7-Spot Commercial Suite',
+    metricLabel: '7 × 4K Master Spots',
   },
 ]
 
