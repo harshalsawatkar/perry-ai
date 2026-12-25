@@ -60,22 +60,22 @@ export const stats = [
 export type BrandLogo = {
   name: string
   displayName: string
-  src: string
+  src?: string
   isSpec?: boolean
 }
 
 export const BRAND_LOGOS: BrandLogo[] = [
-  { name: 'Mahindra', displayName: 'Mahindra', src: '/logos/mahindra.svg' },
-  { name: 'Hyundai', displayName: 'Hyundai', src: '/logos/hyundai.svg' },
-  { name: 'Filmfare', displayName: 'Filmfare', src: '/logos/filmfare.svg' },
-  { name: 'Royal Enfield', displayName: 'Royal Enfield', src: '/logos/royal-enfield.svg' },
-  { name: 'Castrol', displayName: 'Castrol', src: '/logos/castrol.svg' },
-  { name: 'Piaggio', displayName: 'Piaggio', src: '/logos/piaggio.svg' },
-  { name: 'ACCURUB', displayName: 'ACCURUB', src: '/logos/accurub.svg' },
-  { name: 'Autologue Design', displayName: 'Autologue', src: '/logos/autologue.svg' },
-  { name: 'TCU Studios', displayName: 'TCU Studios', src: '/logos/tcu-studios.svg' },
-  { name: 'Tata Motors', displayName: 'Tata Motors', src: '/logos/tata-motors.svg', isSpec: true },
-  { name: 'Saffola', displayName: 'Saffola', src: '/logos/saffola.svg', isSpec: true },
+  { name: 'Mahindra', displayName: 'Mahindra' },
+  { name: 'Hyundai', displayName: 'Hyundai' },
+  { name: 'Filmfare', displayName: 'Filmfare' },
+  { name: 'Royal Enfield', displayName: 'Royal Enfield' },
+  { name: 'Castrol', displayName: 'Castrol' },
+  { name: 'Piaggio', displayName: 'Piaggio' },
+  { name: 'ACCURUB', displayName: 'ACCURUB' },
+  { name: 'Autologue Design', displayName: 'Autologue' },
+  { name: 'TCU Studios', displayName: 'TCU Studios' },
+  { name: 'Tata Motors', displayName: 'Tata Motors', isSpec: true },
+  { name: 'Saffola', displayName: 'Saffola', isSpec: true },
 ]
 
 export const placeholderVideoUrl = 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4' // legacy placeholder kept for CMS rows without a real source

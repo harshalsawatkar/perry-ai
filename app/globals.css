@@ -268,8 +268,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
 /* ------------------------------------------------------------------ */
 
 .autoplay-media { position: absolute; inset: 0; display: block; overflow: hidden; }
-.autoplay-media > video, .autoplay-media > img, .autoplay-media > iframe { display: block; width: 100%; height: 100%; object-fit: cover; }
+.autoplay-media > video, .autoplay-media > img, .autoplay-media > iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .media-embed { border: 0; pointer-events: none; }
+.media-fade { opacity: 0; transition: opacity 280ms ease; }
+.media-fade.is-ready { opacity: 1; }
 .autoplay-cover { container-type: size; }
 .autoplay-cover > iframe.media-embed { position: absolute; top: 50%; left: 50%; width: max(100cqw, 177.7778cqh); height: max(100cqh, 56.25cqw); transform: translate(-50%, -50%); }
 .media-mute { position: relative; z-index: 4; display: grid; width: 2.5rem; height: 2.5rem; flex: 0 0 auto; place-items: center; padding: 0; border: 1px solid rgb(var(--paper-rgb) / 24%); border-radius: 999px; background: rgb(var(--deep-rgb) / 46%); color: var(--paper); pointer-events: auto; backdrop-filter: blur(1.25rem) saturate(160%); -webkit-backdrop-filter: blur(1.25rem) saturate(160%); transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease; }

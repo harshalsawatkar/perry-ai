@@ -16,20 +16,21 @@ const fallbackToneClasses: Record<Tone, string> = {
 }
 
 function LogoMark({ logo, tone }: { logo: BrandLogo; tone: Tone }) {
-  const [failed, setFailed] = useState(false)
+  const [failed, setFailed] = useState(!logo.src)
   const imgRef = useRef<HTMLImageElement>(null)
   const label = `${logo.displayName.toUpperCase()}${logo.isSpec ? '*' : ''}`
 
   // A missing /logos/* file can fail before hydration attaches onError, so
   // also catch already-broken images once the client mounts.
   useEffect(() => {
+    if (!logo.src) return
     const image = imgRef.current
     if (image && image.complete && image.naturalWidth === 0) setFailed(true)
-  }, [])
+  }, [logo.src])
 
   return (
     <span className="brand-logo" title={logo.isSpec ? `${logo.name} — spec commercial` : logo.name}>
-      {failed ? (
+      {failed || !logo.src ? (
         <span
           className={`brand-logo-fallback h-7 md:h-9 text-[0.95rem] transition-colors duration-300 ${fallbackToneClasses[tone]}`}
         >

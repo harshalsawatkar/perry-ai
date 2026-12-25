@@ -2,11 +2,11 @@
 
 import { useRef, type ReactNode } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
-import { ArrowDown, ArrowUpRight } from 'lucide-react'
+import { Play, ArrowDown, ArrowUpRight } from 'lucide-react'
 import { contact, heroBackgroundProject, identity, projectPoster, stats, type PortfolioProject } from '@/lib/portfolio-data'
 import { useCursorLabel } from '@/components/spatial-cursor'
 import { useStageManager } from '@/components/stage-manager-player'
-import { AutoplayVideo, PreviewVideo } from '@/components/preview-video'
+import { AutoplayVideo, PosterImage } from '@/components/preview-video'
 import { BrandLogoWall } from '@/components/brand-logo-wall'
 import { Magnetic } from '@/components/magnetic'
 import { MuteToggle, useMediaAudio } from '@/components/media-audio'
@@ -40,6 +40,7 @@ export function CinemaHero({ children, heroProject = heroBackgroundProject, proo
           <AutoplayVideo
             project={heroProject}
             playing
+            priority
             unmuted={activeUnmutedId === HERO_AUDIO_ID}
             className="hero-video"
             preload="auto"
@@ -102,8 +103,12 @@ export function CinemaHero({ children, heroProject = heroBackgroundProject, proo
                     onFocus={labelNowPlaying}
                     onBlur={clearLabel}
                   >
-                    <span className="hero-now-playing-thumb">
-                      <PreviewVideo project={heroProject} className="h-full w-full object-cover" preload="metadata" />
+                    <span className="hero-now-playing-thumb flex items-center justify-center" style={{ background: projectPoster(heroProject) }}>
+                      {heroProject.posterUrl ? (
+                        <PosterImage project={heroProject} className="h-full w-full object-cover" />
+                      ) : (
+                        <Play size={16} fill="currentColor" aria-hidden="true" className="text-paper/90" />
+                      )}
                     </span>
                     <span className="hero-now-playing-copy">
                       <span className="hero-now-playing-kicker font-mono"><i aria-hidden="true" /> NOW PLAYING</span>

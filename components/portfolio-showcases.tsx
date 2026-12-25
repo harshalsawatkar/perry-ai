@@ -262,7 +262,7 @@ function CinemaStackCard({
         onPointerLeave={() => { onLeave(); setCursorLabel(null) }}
       >
         <motion.div className="cinema-media" style={{ scale: videoScale }}>
-          <AutoplayVideo project={project} playing={playing} unmuted={unmuted} className="cinema-video" preload={active ? 'auto' : 'metadata'} cover />
+          <AutoplayVideo project={project} playing={playing} unmuted={unmuted} className="cinema-video" preload={playing ? 'auto' : 'none'} cover />
         </motion.div>
         <div className="cinema-scrim" aria-hidden="true" />
 
@@ -349,7 +349,7 @@ function BentoFilmCard({
       whileHover={{ y: -4 }}
       transition={{ type: 'spring', stiffness: 320, damping: 30, mass: 0.85 }}
     >
-      <AutoplayVideo project={project} playing={hovered} unmuted={unmuted} className="bento-video" preload="metadata" cover />
+      <AutoplayVideo project={project} playing={hovered} unmuted={unmuted} className="bento-video" preload={hovered ? 'auto' : 'none'} cover />
       <span className="bento-scrim" aria-hidden="true" />
 
       <button
@@ -617,7 +617,7 @@ function TheaterReelCard({
         playing={active || hovered}
         unmuted={unmuted}
         className="absolute inset-0 h-full w-full object-cover"
-        preload={active ? 'auto' : 'metadata'}
+        preload={active || hovered ? 'auto' : 'none'}
       />
       <button
         type="button"

@@ -43,6 +43,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${plexMono.variable} bg-background`}>
+      <head>
+        <link rel="preconnect" href="https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev" />
+      </head>
       <body className="font-sans antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}

@@ -136,7 +136,7 @@ export function DynamicIslandHeader({ projects, reelProject }: { projects: Portf
           onFocus={() => { setExpanded(true); setCursorLabel('[ PLAY REEL ]') }}
           onBlur={() => { setExpanded(false); setCursorLabel(null) }}
         >
-          <PreviewVideo project={islandProject} className="island-media" preload="metadata" />
+          <PreviewVideo project={islandProject} active={expanded} className="island-media" preload="none" />
           <motion.span className="island-compact" animate={{ opacity: expanded ? 0 : 1 }} transition={{ duration: 0.16 }}>REEL</motion.span>
           <motion.span className="island-expanded" animate={{ opacity: expanded ? 1 : 0, x: expanded ? 0 : 8 }} transition={{ duration: 0.18 }}>
             <i /> {islandProject.title} · 16:9
