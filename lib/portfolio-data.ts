@@ -166,7 +166,7 @@ export const heroBackgroundProject: PortfolioProject = {
   category: 'Commercial & Celebrity',
   collection: 'commercial-celebrity',
   sourceType: 'mp4',
-  videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/piaggio-2026-electrik-fx.mp4',
+  videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/piaggio-2026-electrik-fx.mp4',
 }
 
 // Dynamic Island "REEL" pill — AI ACCURUB 2026 (MP4).
@@ -180,7 +180,7 @@ export const islandReelProject: PortfolioProject = {
   category: 'Commercial & Celebrity',
   collection: 'commercial-celebrity',
   sourceType: 'mp4',
-  videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/AI%20ACCURUB%202026.mp4',
+  videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/AI%20ACCURUB%202026.mp4',
 }
 
 export const horizontalProjects: PortfolioProject[] = [
@@ -208,7 +208,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/piaggio-2026-electrik-fx.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/piaggio-2026-electrik-fx.mp4',
   },
   {
     id: 'ai-accurub-2026',
@@ -220,7 +220,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/AI%20ACCURUB%202026.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/AI%20ACCURUB%202026.mp4',
   },
   {
     id: 'accurub-ai-opening',
@@ -232,7 +232,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ACCURUB%20AI%20X%20OPENING.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/ACCURUB%20AI%20X%20OPENING.mp4',
   },
   {
     id: 'accurub-ai-holi',
@@ -244,7 +244,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ACCURUB%20AI%20X%20HOLI.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/ACCURUB%20AI%20X%20HOLI.mp4',
   },
   {
     id: 'accurub-xmas',
@@ -256,7 +256,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ACCURUB%20XMAS.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/ACCURUB%20XMAS.mp4',
   },
   {
     id: 'auto-fido-demo',
@@ -268,7 +268,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/Auto%20Fido%20DEMO%20.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/Auto%20Fido%20DEMO%20.mp4',
   },
   {
     id: 'tata-harrier-demo-02',
@@ -280,7 +280,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/TATA%20harrier%20demo%2002.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/TATA%20harrier%20demo%2002.mp4',
   },
   {
     id: 'saffola-oats-v1-accord',
@@ -292,7 +292,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/Saffola_Oats_V1_Accord.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/Saffola_Oats_V1_Accord.mp4',
   },
   // Branded Series & Cinema — 5 films
   {
@@ -331,7 +331,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Branded Series & Cinema',
     collection: 'branded-series-cinema',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/indian-superman.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/indian-superman.mp4',
   },
   {
     id: 'adhuro-patra',
@@ -343,7 +343,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Branded Series & Cinema',
     collection: 'branded-series-cinema',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/adhuro-patra.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/adhuro-patra.mp4',
   },
   {
     id: 'rupyas-essay-60s-demo',
@@ -355,7 +355,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Branded Series & Cinema',
     collection: 'branded-series-cinema',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/rupyas-essay-60s-demo.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/rupyas-essay-60s-demo.mp4',
   },
   // VIPS Wallet & Finstock Commercials — 7 films
   {
@@ -368,7 +368,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-wallet-cash-back-habit.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/vips-wallet-cash-back-habit.mp4',
   },
   {
     id: 'vips-finstock-diwali',
@@ -380,7 +380,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-diwali.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-diwali.mp4',
   },
   {
     id: 'vips-finstock-father-son',
@@ -392,7 +392,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-father-son.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-father-son.mp4',
   },
   {
     id: 'vips-finstock-fortune-teller',
@@ -404,7 +404,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-fortune-teller.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-fortune-teller.mp4',
   },
   {
     id: 'vips-finstock-late-night-shopping',
@@ -416,7 +416,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-late-night-shopping.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-late-night-shopping.mp4',
   },
   {
     id: 'vips-wallet-made-for-each-other',
@@ -428,7 +428,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-wallet-made-for-each-other.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/vips-wallet-made-for-each-other.mp4',
   },
   {
     id: 'vips-wallet-payment-at-tapri',
@@ -440,7 +440,7 @@ export const horizontalProjects: PortfolioProject[] = [
     category: 'Commercial & Celebrity',
     collection: 'commercial-celebrity',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-wallet-payment-at-tapri.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/vips-wallet-payment-at-tapri.mp4',
   },
 ]
 
@@ -482,7 +482,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'celebrity-brand',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/castrol-moto-ai-2.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/castrol-moto-ai-2.mp4',
   },
   {
     id: 'xuv700-wrong-answer-only',
@@ -508,7 +508,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'motorsport',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/guerrilla-450-al.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/guerrilla-450-al.mp4',
   },
   {
     id: 'reel-gt-v3',
@@ -520,7 +520,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'motorsport',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/reel-gt-v3.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/reel-gt-v3.mp4',
   },
   {
     id: 'hunter-flyscreen-v3',
@@ -532,7 +532,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'motorsport',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/hunter-flyscreen-v3.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/hunter-flyscreen-v3.mp4',
   },
   {
     id: 'adventure-x-v4',
@@ -544,7 +544,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'motorsport',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/adventure-x-v4.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/adventure-x-v4.mp4',
   },
   {
     id: 'ride-fall-enjoy-repeat',
@@ -596,7 +596,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'ai-studies',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-01.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-01.mp4',
   },
   {
     id: 'ai-reel-02',
@@ -608,7 +608,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'ai-studies',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-02.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-02.mp4',
   },
   {
     id: 'ai-reel-03',
@@ -620,7 +620,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'ai-studies',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-03.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-03.mp4',
   },
   {
     id: 'ai-reel-04',
@@ -632,7 +632,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'ai-studies',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-04.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-04.mp4',
   },
   // Executive — 3 reels
   {
@@ -645,7 +645,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'executive',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/asm-piyush-girhepunje.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/asm-piyush-girhepunje.mp4',
   },
   {
     id: 'asm-sagar-joshi-ss-mt',
@@ -657,7 +657,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'executive',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/asm-sagar-joshi-ss-mt.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/asm-sagar-joshi-ss-mt.mp4',
   },
   {
     id: 'asm-arpan-parate',
@@ -669,7 +669,7 @@ export const verticalProjects: PortfolioProject[] = [
     category: 'Vertical Reels',
     collection: 'executive',
     sourceType: 'mp4',
-    videoUrl: 'https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/asm-arpan-parate.mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/asm-arpan-parate.mp4',
   },
 ]
 

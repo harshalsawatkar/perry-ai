@@ -58,6 +58,16 @@ export function HorizontalFilmsSection({ projects }: { projects: PortfolioProjec
   useEffect(() => {
     if (view !== 'deck') return
     let frame = 0
+    let stickyTops = slotRefs.map((ref) => {
+      const node = ref.current
+      return node ? Number.parseFloat(window.getComputedStyle(node).top) || 0 : 0
+    })
+    const measureStickyTops = () => {
+      stickyTops = slotRefs.map((ref) => {
+        const node = ref.current
+        return node ? Number.parseFloat(window.getComputedStyle(node).top) || 0 : 0
+      })
+    }
     const measure = () => {
       frame = 0
       let next = 0
@@ -66,21 +76,26 @@ export function HorizontalFilmsSection({ projects }: { projects: PortfolioProjec
         const node = ref.current
         if (!node) return
         const rect = node.getBoundingClientRect()
-        const stickyTop = Number.parseFloat(window.getComputedStyle(node).top) || 0
+        const stickyTop = stickyTops[index] ?? 0
         if (rect.top <= stickyTop + 2 && rect.bottom > stickyTop + 24) {
           next = index
           found = true
         }
       })
-      setActiveIndex(found ? next : 0)
+      const resolved = found ? next : 0
+      setActiveIndex((current) => (current === resolved ? current : resolved))
     }
     const request = () => { if (!frame) frame = requestAnimationFrame(measure) }
+    const onResize = () => {
+      measureStickyTops()
+      request()
+    }
     request()
     window.addEventListener('scroll', request, { passive: true })
-    window.addEventListener('resize', request)
+    window.addEventListener('resize', onResize, { passive: true })
     return () => {
       window.removeEventListener('scroll', request)
-      window.removeEventListener('resize', request)
+      window.removeEventListener('resize', onResize)
       if (frame) cancelAnimationFrame(frame)
     }
   }, [slotRefs, view])
@@ -164,6 +179,7 @@ export function HorizontalFilmsSection({ projects }: { projects: PortfolioProjec
                   total={films.length}
                   index={index}
                   active={index === activeIndex}
+                  isNext={index === activeIndex + 1}
                   hovered={hoveredKey === key}
                   slotRef={slotRefs[index]}
                   nextSlotRef={slotRefs[index + 1]}
@@ -208,6 +224,7 @@ function CinemaStackCard({
   total,
   index,
   active,
+  isNext,
   hovered,
   slotRef,
   nextSlotRef,
@@ -221,6 +238,7 @@ function CinemaStackCard({
   total: number
   index: number
   active: boolean
+  isNext: boolean
   hovered: boolean
   slotRef: RefObject<HTMLDivElement | null>
   nextSlotRef: RefObject<HTMLDivElement | null> | undefined
@@ -262,7 +280,15 @@ function CinemaStackCard({
         onPointerLeave={() => { onLeave(); setCursorLabel(null) }}
       >
         <motion.div className="cinema-media" style={{ scale: videoScale }}>
-          <AutoplayVideo project={project} playing={playing} unmuted={unmuted} className="cinema-video" preload={playing ? 'auto' : 'none'} cover />
+          <AutoplayVideo
+            project={project}
+            playing={playing}
+            unmuted={unmuted}
+            className="cinema-video"
+            preload={playing ? 'auto' : isNext ? 'metadata' : 'none'}
+            allowPrefetch={isNext}
+            cover
+          />
         </motion.div>
         <div className="cinema-scrim" aria-hidden="true" />
 
@@ -349,7 +375,15 @@ function BentoFilmCard({
       whileHover={{ y: -4 }}
       transition={{ type: 'spring', stiffness: 320, damping: 30, mass: 0.85 }}
     >
-      <AutoplayVideo project={project} playing={hovered} unmuted={unmuted} className="bento-video" preload={hovered ? 'auto' : 'none'} cover />
+      <AutoplayVideo
+        project={project}
+        playing={hovered}
+        unmuted={unmuted}
+        className="bento-video"
+        preload={hovered ? 'auto' : 'none'}
+        allowPrefetch={false}
+        cover
+      />
       <span className="bento-scrim" aria-hidden="true" />
 
       <button
@@ -459,7 +493,7 @@ function ReelsTheater({
   useEffect(() => {
     const measure = () => setMetrics({ vw: window.innerWidth, vh: window.innerHeight })
     measure()
-    window.addEventListener('resize', measure)
+    window.addEventListener('resize', measure, { passive: true })
     return () => window.removeEventListener('resize', measure)
   }, [])
 
@@ -524,6 +558,7 @@ function ReelsTheater({
                   velocity={smoothVelocity}
                   reduceMotion={reduceMotion}
                   active={index === safeActive}
+                  isAdjacent={Math.abs(index - safeActive) === 1}
                   onOpen={() => openReel(project)}
                   setCursorLabel={setCursorLabel}
                 />
@@ -570,6 +605,7 @@ function TheaterReelCard({
   velocity,
   reduceMotion,
   active,
+  isAdjacent,
   onOpen,
   setCursorLabel,
 }: {
@@ -581,6 +617,7 @@ function TheaterReelCard({
   velocity: MotionValue<number>
   reduceMotion: boolean | null
   active: boolean
+  isAdjacent: boolean
   onOpen: () => void
   setCursorLabel: (label: string | null) => void
 }) {
@@ -617,7 +654,8 @@ function TheaterReelCard({
         playing={active || hovered}
         unmuted={unmuted}
         className="absolute inset-0 h-full w-full object-cover"
-        preload={active || hovered ? 'auto' : 'none'}
+        preload={active || hovered ? 'auto' : isAdjacent ? 'metadata' : 'none'}
+        allowPrefetch={isAdjacent}
       />
       <button
         type="button"

@@ -106,7 +106,7 @@ export function DynamicIslandHeader({ projects, reelProject }: { projects: Portf
     const request = () => { if (!frame) frame = requestAnimationFrame(update) }
     update()
     window.addEventListener('scroll', request, { passive: true })
-    window.addEventListener('resize', request)
+    window.addEventListener('resize', request, { passive: true })
     return () => {
       if (frame) cancelAnimationFrame(frame)
       window.removeEventListener('scroll', request)
@@ -136,7 +136,7 @@ export function DynamicIslandHeader({ projects, reelProject }: { projects: Portf
           onFocus={() => { setExpanded(true); setCursorLabel('[ PLAY REEL ]') }}
           onBlur={() => { setExpanded(false); setCursorLabel(null) }}
         >
-          <PreviewVideo project={islandProject} active={expanded} className="island-media" preload="none" />
+          <PreviewVideo project={islandProject} active={expanded} className="island-media" preload={expanded ? 'metadata' : 'none'} />
           <motion.span className="island-compact" animate={{ opacity: expanded ? 0 : 1 }} transition={{ duration: 0.16 }}>REEL</motion.span>
           <motion.span className="island-expanded" animate={{ opacity: expanded ? 1 : 0, x: expanded ? 0 : 8 }} transition={{ duration: 0.18 }}>
             <i /> {islandProject.title} · 16:9

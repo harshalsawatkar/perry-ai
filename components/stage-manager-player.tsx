@@ -4,8 +4,9 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { AnimatePresence, motion } from 'framer-motion'
 import { useLenis } from 'lenis/react'
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, ExternalLink, Pause, Play, Volume2, VolumeX, X } from 'lucide-react'
-import { isYouTubeProject, projectPoster, resolveVideoUrl, youtubeEmbedUrl, youtubeWatchUrl, type PortfolioProject } from '@/lib/portfolio-data'
+import { isYouTubeProject, projectPoster, resolveVideoUrl, youtubeWatchUrl, type PortfolioProject } from '@/lib/portfolio-data'
 import { Magnetic } from '@/components/magnetic'
+import { buildYouTubeNoCookieEmbedUrl, PosterImage } from '@/components/preview-video'
 
 const spring = { type: 'spring', stiffness: 320, damping: 30, mass: 0.85 } as const
 const projectKey = (project: PortfolioProject) => project.id ?? project.order
@@ -25,6 +26,7 @@ export function StageManagerProvider({ children, header }: { children: ReactNode
   const [playlist, setPlaylist] = useState<PortfolioProject[]>([])
   const [playing, setPlaying] = useState(true)
   const [muted, setMuted] = useState(true)
+  const [mediaReady, setMediaReady] = useState(false)
   const [progress, setProgress] = useState(0)
   const [direction, setDirection] = useState<-1 | 1>(1)
   const videoRef = useRef<HTMLVideoElement>(null)
@@ -37,6 +39,7 @@ export function StageManagerProvider({ children, header }: { children: ReactNode
     const list = nextPlaylist.length ? nextPlaylist : [project]
     setPlaylist(list)
     setSelected(project)
+    setMediaReady(false)
     setProgress(0)
     setMuted(!options?.withSound)
     setPlaying(true)
@@ -54,6 +57,7 @@ export function StageManagerProvider({ children, header }: { children: ReactNode
     setDirection(nextDirection)
     const next = playlist[(current + nextDirection + playlist.length) % playlist.length]
     setSelected(next)
+    setMediaReady(false)
     setProgress(0)
     setPlaying(true)
   }, [playlist, selected])
@@ -95,7 +99,9 @@ export function StageManagerProvider({ children, header }: { children: ReactNode
       if (muted) return
       setMuted(true)
       video.muted = true
-      video.play().catch(() => undefined)
+      video.play().catch(() => {
+        // Ignore secondary autoplay rejection when browser requires direct interaction.
+      })
     })
   }, [selected, muted])
 
@@ -158,26 +164,40 @@ export function StageManagerProvider({ children, header }: { children: ReactNode
                         transition={spring}
                       />
                     )}
+                    {(selected.posterUrl || (selectedIsYouTube && selected.youtubeId)) && (
+                      <PosterImage
+                        project={selected}
+                        priority
+                        className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover"
+                      />
+                    )}
                     {selectedIsYouTube && selected.youtubeId ? (
                       <iframe
-                        className="stage-embed"
-                        src={youtubeEmbedUrl(selected.youtubeId, { autoplay: true, muted })}
+                        className={`stage-embed media-fade${mediaReady ? ' is-ready' : ''}`}
+                        src={buildYouTubeNoCookieEmbedUrl(selected.youtubeId, {
+                          autoplay: true,
+                          muted,
+                          playsInline: true,
+                        })}
                         title={`${selected.title} — YouTube player`}
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         allowFullScreen
                         referrerPolicy="strict-origin-when-cross-origin"
+                        onLoad={() => setMediaReady(true)}
                       />
                     ) : (
                       <>
                         <video
                           ref={videoRef}
                           src={resolveVideoUrl(selected)}
-                          className="h-full w-full object-cover"
+                          className={`h-full w-full object-cover media-fade${mediaReady ? ' is-ready' : ''}`}
                           autoPlay
                           muted={muted}
                           playsInline
                           loop
-                          preload="metadata"
+                          preload="auto"
+                          onLoadedData={() => setMediaReady(true)}
+                          onCanPlay={() => setMediaReady(true)}
                           onPlay={() => setPlaying(true)}
                           onPause={() => setPlaying(false)}
                           onTimeUpdate={(event) => {

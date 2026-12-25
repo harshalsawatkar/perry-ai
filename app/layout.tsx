@@ -3,8 +3,19 @@ import { Space_Grotesk, IBM_Plex_Mono } from 'next/font/google'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
-const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space-grotesk' })
-const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-ibm-plex-mono' })
+const spaceGrotesk = Space_Grotesk({
+  subsets: ['latin'],
+  display: 'swap',
+  preload: true,
+  variable: '--font-space-grotesk',
+})
+const plexMono = IBM_Plex_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  display: 'swap',
+  preload: true,
+  variable: '--font-ibm-plex-mono',
+})
 
 export const metadata: Metadata = {
   title: 'PERRY AI — Prashant Maravi | AI Video Director & Commercial Editor',
@@ -44,8 +55,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${plexMono.variable} bg-background`}>
       <head>
-        <link rel="preconnect" href="https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev" />
+        <link rel="preconnect" href="https://perry-media.stealthgrowthin.workers.dev" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://perry-media.stealthgrowthin.workers.dev" />
+        <link rel="preconnect" href="https://www.youtube-nocookie.com" />
+        <link rel="dns-prefetch" href="https://www.youtube-nocookie.com" />
+        <link rel="preconnect" href="https://i.ytimg.com" />
+        <link rel="dns-prefetch" href="https://i.ytimg.com" />
       </head>
       <body className="font-sans antialiased">
         {children}

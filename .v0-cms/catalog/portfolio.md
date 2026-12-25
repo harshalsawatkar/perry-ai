@@ -21,7 +21,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/piaggio-2026-electrik-fx.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/piaggio-2026-electrik-fx.mp4"
   - id: ai-accurub-2026
     order: 3
     title: "AI ACCURUB 2026"
@@ -31,7 +31,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/AI%20ACCURUB%202026.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/AI%20ACCURUB%202026.mp4"
   - id: accurub-ai-opening
     order: 4
     title: "ACCURUB AI × OPENING"
@@ -41,7 +41,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ACCURUB%20AI%20X%20OPENING.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/ACCURUB%20AI%20X%20OPENING.mp4"
   - id: accurub-ai-holi
     order: 5
     title: "ACCURUB AI × HOLI"
@@ -51,7 +51,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ACCURUB%20AI%20X%20HOLI.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/ACCURUB%20AI%20X%20HOLI.mp4"
   - id: accurub-xmas
     order: 6
     title: "ACCURUB XMAS"
@@ -61,7 +61,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ACCURUB%20XMAS.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/ACCURUB%20XMAS.mp4"
   - id: auto-fido-demo
     order: 7
     title: "Auto Fido DEMO"
@@ -71,7 +71,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/Auto%20Fido%20DEMO%20.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/Auto%20Fido%20DEMO%20.mp4"
   - id: tata-harrier-demo-02
     order: 8
     title: "TATA Harrier Demo 02"
@@ -81,7 +81,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/TATA%20harrier%20demo%2002.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/TATA%20harrier%20demo%2002.mp4"
   - id: saffola-oats-v1-accord
     order: 9
     title: "Saffola Oats V1 Accord"
@@ -91,7 +91,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/Saffola_Oats_V1_Accord.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/Saffola_Oats_V1_Accord.mp4"
   - id: hyundai-filmfare-huma-qureshi
     order: 10
     title: "Hyundai × Filmfare | Huma Qureshi"
@@ -123,7 +123,7 @@ projects:
     category: "Branded Series & Cinema"
     collection: "branded-series-cinema"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/indian-superman.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/indian-superman.mp4"
   - id: adhuro-patra
     order: 13
     title: "Adhuro Patra"
@@ -133,7 +133,7 @@ projects:
     category: "Branded Series & Cinema"
     collection: "branded-series-cinema"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/adhuro-patra.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/adhuro-patra.mp4"
   - id: rupyas-essay-60s-demo
     order: 14
     title: "Rupya's Essay 60s Demo"
@@ -143,7 +143,7 @@ projects:
     category: "Branded Series & Cinema"
     collection: "branded-series-cinema"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/rupyas-essay-60s-demo.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/rupyas-essay-60s-demo.mp4"
   - id: xuv700-sonakshi-officeonthego
     order: 15
     title: "Mahindra XUV7XO × Sonakshi Sinha #officeonthego"
@@ -175,7 +175,7 @@ projects:
     category: "Vertical Reels"
     collection: "celebrity-brand"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/castrol-moto-ai-2.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/castrol-moto-ai-2.mp4"
   - id: xuv700-wrong-answer-only
     order: 18
     title: "Mahindra XUV700 — Wrong Answer Only"
@@ -196,7 +196,7 @@ projects:
     category: "Vertical Reels"
     collection: "motorsport"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/guerrilla-450-al.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/guerrilla-450-al.mp4"
   - id: reel-gt-v3
     order: 20
     title: "Reel GT v3"
@@ -206,7 +206,7 @@ projects:
     category: "Vertical Reels"
     collection: "motorsport"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/reel-gt-v3.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/reel-gt-v3.mp4"
   - id: hunter-flyscreen-v3
     order: 21
     title: "Hunter Flyscreen v3"
@@ -216,7 +216,7 @@ projects:
     category: "Vertical Reels"
     collection: "motorsport"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/hunter-flyscreen-v3.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/hunter-flyscreen-v3.mp4"
   - id: adventure-x-v4
     order: 22
     title: "Adventure X V4"
@@ -226,7 +226,7 @@ projects:
     category: "Vertical Reels"
     collection: "motorsport"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/adventure-x-v4.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/adventure-x-v4.mp4"
   - id: ride-fall-enjoy-repeat
     order: 23
     title: "Ride · Fall · Enjoy Repeat"
@@ -269,7 +269,7 @@ projects:
     category: "Vertical Reels"
     collection: "ai-studies"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-01.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-01.mp4"
   - id: ai-reel-02
     order: 27
     title: "AI Reel 02"
@@ -279,7 +279,7 @@ projects:
     category: "Vertical Reels"
     collection: "ai-studies"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-02.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-02.mp4"
   - id: ai-reel-03
     order: 28
     title: "AI Reel 03"
@@ -289,7 +289,7 @@ projects:
     category: "Vertical Reels"
     collection: "ai-studies"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-03.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-03.mp4"
   - id: ai-reel-04
     order: 29
     title: "AI Reel 04"
@@ -299,7 +299,7 @@ projects:
     category: "Vertical Reels"
     collection: "ai-studies"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/ai-reel-04.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/ai-reel-04.mp4"
   - id: asm-piyush-girhepunje
     order: 30
     title: "ASM — Piyush Girhepunje"
@@ -309,7 +309,7 @@ projects:
     category: "Vertical Reels"
     collection: "executive"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/asm-piyush-girhepunje.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/asm-piyush-girhepunje.mp4"
   - id: asm-sagar-joshi-ss-mt
     order: 31
     title: "ASM — Sagar Joshi SS-MT"
@@ -319,7 +319,7 @@ projects:
     category: "Vertical Reels"
     collection: "executive"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/asm-sagar-joshi-ss-mt.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/asm-sagar-joshi-ss-mt.mp4"
   - id: asm-arpan-parate
     order: 32
     title: "ASM — Arpan Parate"
@@ -329,7 +329,7 @@ projects:
     category: "Vertical Reels"
     collection: "executive"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/asm-arpan-parate.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/asm-arpan-parate.mp4"
   - id: vips-wallet-cash-back-habit
     order: 33
     title: "VIPS Wallet — Cash Back Habit"
@@ -339,7 +339,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-wallet-cash-back-habit.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/vips-wallet-cash-back-habit.mp4"
   - id: vips-finstock-diwali
     order: 34
     title: "VIPS Finstock — Diwali"
@@ -349,7 +349,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-diwali.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-diwali.mp4"
   - id: vips-finstock-father-son
     order: 35
     title: "VIPS Finstock — Father & Son"
@@ -359,7 +359,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-father-son.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-father-son.mp4"
   - id: vips-finstock-fortune-teller
     order: 36
     title: "VIPS Finstock — Fortune Teller"
@@ -369,7 +369,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-fortune-teller.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-fortune-teller.mp4"
   - id: vips-finstock-late-night-shopping
     order: 37
     title: "VIPS Finstock — Late Night Shopping"
@@ -379,7 +379,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-finstock-late-night-shopping.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/vips-finstock-late-night-shopping.mp4"
   - id: vips-wallet-made-for-each-other
     order: 38
     title: "VIPS Wallet — Made For Each Other"
@@ -389,7 +389,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-wallet-made-for-each-other.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/vips-wallet-made-for-each-other.mp4"
   - id: vips-wallet-payment-at-tapri
     order: 39
     title: "VIPS Wallet — Payment At Tapri"
@@ -399,7 +399,7 @@ projects:
     category: "Commercial & Celebrity"
     collection: "commercial-celebrity"
     sourceType: mp4
-    videoUrl: "https://pub-90b819e53c8144669d030ecc15e15dae.r2.dev/videos/vips-wallet-payment-at-tapri.mp4"
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/vips-wallet-payment-at-tapri.mp4"
 pipeline:
   - title: BRIEF & STORYBOARD
     description: No 80-slide decks. Just lethal hooks and locked styleframes.

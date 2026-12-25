@@ -12,8 +12,6 @@ import { Magnetic } from '@/components/magnetic'
 import { MuteToggle, useMediaAudio } from '@/components/media-audio'
 import { trackSheen } from '@/components/glass-sheen'
 
-const spring = { type: 'spring', stiffness: 320, damping: 30, mass: 0.85 } as const
-const revealEase = [0.22, 1, 0.36, 1] as const
 const heroLines = ['Commercials that look', 'like $200K. Delivered', 'before the deck.']
 const fluidContainer = 'mx-auto w-full max-w-[1920px] px-[clamp(1.25rem,4vw,5.5rem)]'
 const HERO_AUDIO_ID = 'hero-reel'
@@ -62,42 +60,34 @@ export function CinemaHero({ children, heroProject = heroBackgroundProject, proo
             </div>
 
             <div className="hero-content">
-              <motion.div className="availability-badge font-mono" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.1 }}>
+              <div className="availability-badge font-mono">
                 <i aria-hidden="true" /> {identity.availability}
-              </motion.div>
-              <motion.p className="hero-name font-mono" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.18 }}>
+              </div>
+              <p className="hero-name font-mono">
                 {identity.name} <span>· {identity.role}</span>
-              </motion.p>
+              </p>
 
               <div className="hero-stage">
                 <div className="hero-headline-col">
                   <h1 className="hero-headline text-[clamp(2rem,3.6vw,4rem)] leading-[1.02] tracking-[-0.03em] max-w-[24ch]">
-                    {heroLines.map((line, index) => (
+                    {heroLines.map((line) => (
                       <span className="hero-headline-mask" key={line}>
-                        <motion.span
-                          className="hero-headline-line"
-                          initial={{ y: '105%' }}
-                          animate={{ y: '0%' }}
-                          transition={{ duration: 1.05, ease: revealEase, delay: 0.2 + index * 0.08 }}
-                        >
+                        <span className="hero-headline-line">
                           {line}
-                        </motion.span>
+                        </span>
                       </span>
                     ))}
                   </h1>
-                  <motion.p className="hero-bio line-clamp-2" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.5 }}>
+                  <p className="hero-bio line-clamp-2">
                     {identity.bio}
-                  </motion.p>
+                  </p>
                 </div>
 
                 <Magnetic className="hero-now-playing-wrap hidden lg:flex" maxOffset={18}>
-                  <motion.button
+                  <button
                     type="button"
                     className="hero-now-playing"
                     onClick={rollTheTape}
-                    initial={{ opacity: 0, y: 24 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ ...spring, delay: 0.62 }}
                     onMouseEnter={labelNowPlaying}
                     onMouseLeave={clearLabel}
                     onFocus={labelNowPlaying}
@@ -105,7 +95,7 @@ export function CinemaHero({ children, heroProject = heroBackgroundProject, proo
                   >
                     <span className="hero-now-playing-thumb flex items-center justify-center" style={{ background: projectPoster(heroProject) }}>
                       {heroProject.posterUrl ? (
-                        <PosterImage project={heroProject} className="h-full w-full object-cover" />
+                        <PosterImage project={heroProject} priority className="h-full w-full object-cover" />
                       ) : (
                         <Play size={16} fill="currentColor" aria-hidden="true" className="text-paper/90" />
                       )}
@@ -116,11 +106,11 @@ export function CinemaHero({ children, heroProject = heroBackgroundProject, proo
                       <small className="font-mono">FLAGSHIP REEL · {heroProject.aspect}</small>
                     </span>
                     <ArrowUpRight size={16} aria-hidden="true" />
-                  </motion.button>
+                  </button>
                 </Magnetic>
               </div>
 
-              <motion.div className="hero-actions" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.44 }}>
+              <div className="hero-actions">
                 <Magnetic>
                   <button
                     className="hero-button hero-button-primary"
@@ -144,7 +134,7 @@ export function CinemaHero({ children, heroProject = heroBackgroundProject, proo
                     Skip to the Proof ({proofCount ?? 32}) <ArrowDown size={14} aria-hidden="true" />
                   </a>
                 </Magnetic>
-              </motion.div>
+              </div>
             </div>
           </div>
 
