@@ -1,0 +1,105 @@
+'use client'
+
+import { useEffect, useRef, useState } from 'react'
+import { BRAND_LOGOS, type BrandLogo } from '@/lib/portfolio-data'
+
+type Tone = 'on-dark' | 'on-light'
+
+const imageToneClasses: Record<Tone, string> = {
+  'on-dark': 'brightness-0 invert opacity-70 hover:brightness-100 hover:invert-0 hover:opacity-100',
+  'on-light': 'grayscale opacity-70 hover:grayscale-0 hover:opacity-100',
+}
+
+const fallbackToneClasses: Record<Tone, string> = {
+  'on-dark': 'text-paper/70 hover:text-gold',
+  'on-light': 'text-ink/65 hover:text-ink',
+}
+
+function LogoMark({ logo, tone }: { logo: BrandLogo; tone: Tone }) {
+  const [failed, setFailed] = useState(false)
+  const imgRef = useRef<HTMLImageElement>(null)
+  const label = `${logo.displayName.toUpperCase()}${logo.isSpec ? '*' : ''}`
+
+  // A missing /logos/* file can fail before hydration attaches onError, so
+  // also catch already-broken images once the client mounts.
+  useEffect(() => {
+    const image = imgRef.current
+    if (image && image.complete && image.naturalWidth === 0) setFailed(true)
+  }, [])
+
+  return (
+    <span className="brand-logo" title={logo.isSpec ? `${logo.name} — spec commercial` : logo.name}>
+      {failed ? (
+        <span
+          className={`brand-logo-fallback h-7 md:h-9 text-[0.95rem] transition-colors duration-300 ${fallbackToneClasses[tone]}`}
+        >
+          {label}
+        </span>
+      ) : (
+        <img
+          ref={imgRef}
+          src={logo.src}
+          alt={logo.isSpec ? `${logo.name} — spec commercial` : logo.name}
+          width={140}
+          height={36}
+          loading="lazy"
+          decoding="async"
+          draggable={false}
+          className={`h-7 md:h-9 w-auto max-w-[140px] object-contain transition-all duration-300 ${imageToneClasses[tone]}`}
+          onError={() => setFailed(true)}
+        />
+      )}
+    </span>
+  )
+}
+
+type BrandLogoWallProps = {
+  tone?: Tone
+  layout?: 'marquee' | 'grid'
+  label?: string
+  className?: string
+}
+
+const CAPTION = '[BRANDS & PRODUCTION COLLABS · INCLUDES SPEC COMMERCIALS]'
+
+export function BrandLogoWall({ tone = 'on-light', layout = 'grid', label, className = '' }: BrandLogoWallProps) {
+  if (layout === 'marquee') {
+    return (
+      <div className={`brand-wall brand-wall-marquee ${className}`}>
+        {label && (
+          <div className="brand-wall-label font-mono">
+            <span>{label}</span>
+            <small>*Spec Commercials</small>
+          </div>
+        )}
+        <div className="brand-marquee" role="group" aria-label="Selected brand partners">
+          <div className="brand-marquee-track">
+            {[0, 1].map((copy) => (
+              <div className="brand-marquee-group" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
+                {BRAND_LOGOS.map((logo) => <LogoMark key={`${copy}-${logo.name}`} logo={logo} tone={tone} />)}
+              </div>
+            ))}
+          </div>
+        </div>
+        <p className="brand-wall-caption font-mono">{CAPTION}</p>
+      </div>
+    )
+  }
+
+  return (
+    <div className={`brand-wall brand-wall-grid ${className}`}>
+      {label && (
+        <div className="brand-wall-head font-mono">
+          <span>{label}</span>
+          <small>*Spec Commercials</small>
+        </div>
+      )}
+      <ul className="brand-grid" aria-label="Brands and studios">
+        {BRAND_LOGOS.map((logo) => (
+          <li key={logo.name}><LogoMark logo={logo} tone={tone} /></li>
+        ))}
+      </ul>
+      <p className="brand-wall-caption font-mono">{CAPTION}</p>
+    </div>
+  )
+}
