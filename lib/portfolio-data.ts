@@ -106,7 +106,7 @@ function withBrandLogo(brandName: string): { logoSrc?: string; logoColorMode?: B
   return { logoSrc: logo.src, logoColorMode: logo.colorMode ?? 'mono' }
 }
 
-// Verified campaign highlights referencing real portfolio deliverables and official local logos.
+// Human-written campaign stories referencing real portfolio deliverables and official local logos.
 export const portfolioTestimonials: PortfolioTestimonial[] = [
   {
     id: 'piaggio-electrik-fx',
@@ -116,7 +116,7 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'PIAGGIO 2026 Electrik FX Range',
     format: '16:9 FILM',
     quote:
-      'Cinema-grade EV launch film built end-to-end: concept framing, AI-augmented sequences, rhythmic sound design, and a DaVinci Resolve master ready for widescreen debut.',
+      'EV launches live or die on feeling modern without feeling cold. We shaped every cut around silence, torque, and light — turning technical specs into a four-minute film people actually want to sit through.',
     role: 'EV Launch Film',
     companyContext: '16:9 Commercial · Flagship 4-min Cut',
     metricLabel: 'Hero Flagship Film',
@@ -129,9 +129,9 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Hyundai × Filmfare Branded Series',
     format: 'SERIES',
     quote:
-      'Multi-episode celebrity branded series edited for consistent storytelling across Huma Qureshi and Vedang Raina episodes — sharp pacing, clean colour, broadcast-ready finish.',
+      "When you're editing talent as expressive as Huma and Vedang, the smartest move is knowing when to get out of the way. We chased honest pauses and natural rhythm so every episode felt like a conversation, not a commercial.",
     role: 'Branded Series',
-    companyContext: '16:9 Series · Multi-Episode Delivery',
+    companyContext: '16:9 Series · 2 Celebrity Episodes',
     metricLabel: '2 Celebrity Episodes',
   },
   {
@@ -142,7 +142,7 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Mahindra Thar & XUV7XO Campaigns',
     format: '9:16 + 16:9',
     quote:
-      'Integrated widescreen and 9:16 social campaign suite featuring John Abraham and Sonakshi Sinha — engineered for 3-second hook retention and cross-platform playback.',
+      'Some briefs give you weeks; campaign days give you hours. Keeping a calm timeline while moving between widescreen cinema and thumb-stopping 9:16 hooks meant every frame still landed with punch when the deadline hit.',
     role: 'Celebrity & Automotive',
     companyContext: '16:9 + 9:16 · Launch & Social Suite',
     metricLabel: '4+ Campaign Films',
@@ -155,9 +155,9 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Guerrilla 450 AL & Reel GT v3',
     format: '9:16 REEL',
     quote:
-      'High-energy vertical motorsport edits built for Meta & Reels — throttle-synced sound cuts, kinetic transitions, and punchy contrast grading tailored for mobile screens.',
+      "Motorcycle films aren't watched with just your eyes — you feel them in your chest. We cut every reel off the exhaust note and the breath before the throttle, so a stranger scrolling at midnight stops and feels the road.",
     role: 'Motorsport Reels',
-    companyContext: '9:16 Vertical · Launch & Accessory Cuts',
+    companyContext: '9:16 Vertical · 6 Vertical Reels',
     metricLabel: '6 Vertical Reels',
   },
   {
@@ -168,7 +168,7 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'Castrol Moto AI 2',
     format: '9:16 REEL',
     quote:
-      'AI-native motorsport commercial blending generative motion craft with tight commercial pacing — delivered without a 40-person studio crew or weeks of weather delays.',
+      'Good AI filmmaking should never make a viewer think about the tool. We spent the extra hours on motion weight, lighting continuity, and sound design until the only thing left on screen was pure speed and adrenaline.',
     role: 'AI Commercial',
     companyContext: '9:16 Vertical · Motorsport AI Ad',
     metricLabel: 'AI-Native Production',
@@ -181,7 +181,7 @@ export const portfolioTestimonials: PortfolioTestimonial[] = [
     projectTitle: 'VIPS Wallet & Finstock Ad Suite',
     format: '4K 16:9',
     quote:
-      'Seven-spot 4K commercial slate spanning festive campaigns, storytelling spots, and product humour — unified colour pipeline and rapid delivery across all 7 master cuts.',
+      'Fintech ads usually feel like spreadsheets. Across seven 4K spots — Diwali warmth, late-night laughs, tea-stall banter — we treated every second like a mini short film so the brand felt like a friend, not an app.',
     role: 'Fintech Brand Slate',
     companyContext: '4K 16:9 · 7-Spot Commercial Suite',
     metricLabel: '7 × 4K Master Spots',
