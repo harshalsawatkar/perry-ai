@@ -124,6 +124,16 @@ projects:
     collection: "branded-series-cinema"
     sourceType: mp4
     videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/indian-superman.mp4"
+  - id: green-lantern-of-bharat
+    order: 40
+    title: "Green Lantern of Bharat"
+    subtitle: "AI Concept Trailer"
+    tag: "AI Concept Trailer"
+    aspect: "16:9"
+    category: "Branded Series & Cinema"
+    collection: "branded-series-cinema"
+    sourceType: mp4
+    videoUrl: "https://perry-media.stealthgrowthin.workers.dev/videos/Green%20lantern%20of%20Bharat.mp4"
   - id: adhuro-patra
     order: 13
     title: "Adhuro Patra"

@@ -282,7 +282,7 @@ export const heroBackgroundProject: PortfolioProject = {
 // Dynamic Island "REEL" pill — AI ACCURUB 2026 (MP4).
 export const islandReelProject: PortfolioProject = {
   id: 'island-ai-accurub-2026',
-  order: 40,
+  order: 41,
   title: 'AI ACCURUB 2026',
   subtitle: 'Flagship AI Brand Film',
   tag: 'Flagship AI Film',
@@ -442,6 +442,18 @@ export const horizontalProjects: PortfolioProject[] = [
     collection: 'branded-series-cinema',
     sourceType: 'mp4',
     videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/indian-superman.mp4',
+  },
+  {
+    id: 'green-lantern-of-bharat',
+    order: 40,
+    title: 'Green Lantern of Bharat',
+    subtitle: 'AI Concept Trailer',
+    tag: 'AI Concept Trailer',
+    aspect: '16:9',
+    category: 'Branded Series & Cinema',
+    collection: 'branded-series-cinema',
+    sourceType: 'mp4',
+    videoUrl: 'https://perry-media.stealthgrowthin.workers.dev/videos/Green%20lantern%20of%20Bharat.mp4',
   },
   {
     id: 'adhuro-patra',
