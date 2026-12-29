@@ -20,7 +20,15 @@ export type PortfolioProject = {
   posterUrl?: string
 }
 
-export type BtsFilm = { youtubeId: string; title: string; subtitle: string; tag: string }
+export type BtsFilm = {
+  sourceType?: VideoSourceType
+  videoUrl?: string
+  youtubeId?: string
+  posterUrl?: string
+  title: string
+  subtitle: string
+  tag: string
+}
 
 export type PipelineStep = {
   title: string
@@ -814,8 +822,10 @@ export function buildBtsProjects(pipeline: PipelineStep[]): PortfolioProject[] {
   return pipeline.flatMap((step, index) => {
     const bts = step.bts ?? btsFallbacks[index]
     if (!bts) return []
+    const isMp4 = bts.sourceType === 'mp4' && Boolean(bts.videoUrl)
+    const keyPart = isMp4 ? (bts.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24) || 'mp4') : (bts.youtubeId ?? 'yt')
     return [{
-      id: `bts-${String(index + 1).padStart(2, '0')}-${bts.youtubeId}`,
+      id: `bts-${String(index + 1).padStart(2, '0')}-${keyPart}`,
       order: 100 + index,
       title: bts.title,
       subtitle: bts.subtitle,
@@ -823,9 +833,10 @@ export function buildBtsProjects(pipeline: PipelineStep[]): PortfolioProject[] {
       aspect: '16:9' as const,
       category: 'Commercial & Celebrity' as const,
       collection: 'commercial-celebrity' as const,
-      sourceType: 'youtube' as const,
-      youtubeId: bts.youtubeId,
-      posterUrl: youtubePosterUrl(bts.youtubeId),
+      sourceType: isMp4 ? 'mp4' as const : 'youtube' as const,
+      videoUrl: isMp4 ? bts.videoUrl : undefined,
+      youtubeId: isMp4 ? undefined : bts.youtubeId,
+      posterUrl: bts.posterUrl ?? (!isMp4 && bts.youtubeId ? youtubePosterUrl(bts.youtubeId) : undefined),
     }]
   })
 }

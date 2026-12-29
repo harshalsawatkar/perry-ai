@@ -17,14 +17,32 @@ import {
   type PortfolioProject,
   type RatePlan,
 } from '@/lib/portfolio-data'
+import { sortProjectsByOrder } from '@/lib/cms-schema'
 
-export default function Portfolio({ projects, pipeline, rates, studioStack }: { projects: PortfolioProject[]; pipeline: PipelineStep[]; rates: RatePlan[]; studioStack: string[] }) {
-  const catalog = Array.isArray(projects) ? projects : []
+type PortfolioProps = {
+  projects: PortfolioProject[]
+  heroVideo?: PortfolioProject
+  islandReel?: PortfolioProject
+  pipeline: PipelineStep[]
+  rates: RatePlan[]
+  studioStack: string[]
+}
+
+export default function Portfolio({
+  projects,
+  heroVideo,
+  islandReel,
+  pipeline,
+  rates,
+  studioStack,
+}: PortfolioProps) {
+  const catalog = Array.isArray(projects) ? sortProjectsByOrder(projects) : []
   const films = catalog.filter((project) => project.aspect === '16:9')
   const reels = catalog.filter((project) => project.aspect === '9:16')
-  const heroProject = catalog.find((project) => project.id === heroBackgroundProject.id) ?? heroBackgroundProject
-  const islandProject = catalog.find((project) => project.id === islandReelProject.id) ?? islandReelProject
+  const heroProject = heroVideo ?? catalog.find((project) => project.id === heroBackgroundProject.id) ?? heroBackgroundProject
+  const islandProject = islandReel ?? catalog.find((project) => project.id === islandReelProject.id) ?? islandReelProject
   const btsProjects = buildBtsProjects(pipeline)
+
   return (
     <SmoothScroll>
       <CursorProvider>
