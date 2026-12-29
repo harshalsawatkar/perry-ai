@@ -239,7 +239,7 @@ export function AdminStudio() {
 
   if (loading && !session) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-deep text-paper font-mono text-xs">
+      <div className="admin-surface flex min-h-screen items-center justify-center bg-deep text-paper font-mono text-xs">
         Loading Perry AI CMS…
       </div>
     )
@@ -247,7 +247,7 @@ export function AdminStudio() {
 
   if (!session?.configured) {
     return (
-      <main className="min-h-screen bg-deep px-6 py-16 text-paper">
+      <main className="admin-surface min-h-screen bg-deep px-6 py-16 text-paper">
         <div className="mx-auto max-w-xl space-y-5 rounded-3xl border border-paper/15 bg-elevated/30 p-8">
           <Lock className="size-7 text-gold" />
           <h1 className="text-2xl font-bold">Perry AI CMS Setup Required</h1>
@@ -271,7 +271,7 @@ export function AdminStudio() {
 
   if (!session.authenticated) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-deep px-6 text-paper">
+      <main className="admin-surface flex min-h-screen items-center justify-center bg-deep px-6 text-paper">
         <form onSubmit={handleLogin} className="w-full max-w-sm space-y-5 rounded-3xl border border-paper/15 bg-elevated/30 p-8">
           <div className="space-y-1">
             <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-gold">PERRY AI · CMS</p>
@@ -301,7 +301,7 @@ export function AdminStudio() {
   }
 
   return (
-    <main className="min-h-screen bg-deep pb-28 text-paper">
+    <main className="admin-surface min-h-screen bg-deep pb-28 text-paper">
       <header className="sticky top-0 z-20 border-b border-paper/10 bg-deep/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
           <div className="flex items-center gap-3">
